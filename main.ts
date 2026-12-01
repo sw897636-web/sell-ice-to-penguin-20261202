@@ -20,7 +20,9 @@ const candidates: Candidate[] = [
   },
   {
     text: "One slab, and your morning commute becomes a toboggan run — belly down, no waddling, and you're home before the neighbours have even found their feet, and the slide is yours alone.",
-    scores: [5, 4, 5, 4, 5],
+    // Quick review 17/25 REWORK: belly-sliding is the most overused penguin
+    // visual (criterion 4) and the "and ... and ... and" tail is a run-on (criterion 5).
+    scores: [5, 4, 5, 3, 3],
   },
   {
     text: "Your iceberg is shrinking, sir — this is the spare. Same view, same breeze, and the rent is already paid in full.",
@@ -28,7 +30,9 @@ const candidates: Candidate[] = [
   },
   {
     text: "Buy the slab and the whole rookery slides over to your place — instant dance floor, instant status, and you never have to host again.",
-    scores: [5, 4, 4, 4, 4],
+    // Quick review pick: sidesteps snow/cold/fish, sells status and a crowd
+    // (a real reason to want the ice), clean setup with a sharp turn.
+    scores: [5, 4, 5, 5, 4],
   },
   {
     text: "It's not ice, sir, it's a portable winter — take it anywhere, and every puddle you meet suddenly knows who's boss.",
